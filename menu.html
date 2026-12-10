@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en" translate="no">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#f5f5f7" />
+  <meta name="color-scheme" content="light" />
+  <title>Menu — Capitol Catering</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="description" content="Explore Capitol Catering's seasonal Ghanaian & continental menus — starters, mains, grills, platters, and signature drinks." />
+  <script>
+    history.scrollRestoration = 'manual';
+    matchMedia('(pointer: fine)').matches && document.documentElement.classList.add('has-ruler');
+  </script>
+</head>
+<body>
+  <div id="app">
+    <header class="nav is-in" id="nav">
+      <a class="nav__brand" href="/" aria-label="Capitol Catering home">
+        <svg class="logo-mark" viewBox="0 0 120 100" aria-hidden="true">
+          <path d="M51 35 C47 26, 51 16, 54 9 C54 18, 52 25, 55 34 Z" fill="#b86145" />
+          <path d="M56 38 C59 27, 63 18, 58 7 C57 18, 54 27, 56 38 Z" fill="#1d1d1f" />
+          <ellipse cx="52" cy="48" rx="22" ry="4.5" fill="#5b4336" />
+          <path d="M10 43 C23 43, 35 45, 76 47 C77 65, 65 78, 49 78 C31 78, 20 62, 10 43 Z" fill="none" stroke="#1d1d1f" stroke-width="2.6" stroke-linejoin="round" />
+          <path d="M13 45 C23 64, 34 76, 50 76 C64 76, 74 66, 76 50 C71 67, 61 75, 49 75 C35 75, 24 63, 13 45 Z" fill="#1d1d1f" />
+          <path d="M77 52 C88 45, 95 51, 88 60 C82 67, 81 74, 87 79" fill="none" stroke="#b86145" stroke-width="3.6" stroke-linecap="round" />
+          <ellipse cx="50" cy="86" rx="17" ry="5.5" fill="none" stroke="#b86145" stroke-width="2.6" />
+        </svg>
+        <span class="nav__word nav__word--capitol">
+          <span class="nav__cap">CAPITOL</span>
+          <span class="nav__cat">CATERING</span>
+        </span>
+      </a>
+      <nav class="nav__links" aria-label="Sections">
+        <a href="/menu.html" data-roll>Menu</a>
+        <a href="/about.html" data-roll>About</a>
+        <a href="/booking.html" data-roll>Booking</a>
+        <a href="/contact.html" data-roll>Contact</a>
+      </nav>
+      <div class="nav__actions">
+        <a class="nav__signin" href="/" data-roll>Home</a>
+        <a class="btn btn--dark btn--s" href="/booking.html" data-btn><span class="btn__skin"></span><span class="btn__label">Book an event</span><span class="btn__arrow">→</span></a>
+      </div>
+    </header>
+
+    <main class="menu-page">
+      <!-- HERO + INTERACTIVE 3D RING SPOTLIGHT -->
+      <section class="menu-hero">
+        <div class="menu-hero__head">
+          <h1 class="menu-hero__title">
+            <span data-reveal="hero-chars">Seasonal<br />Menu</span>
+            <span class="menu-hero__sub" data-reveal="hero-words">Freshly plated Ghanaian &amp; continental classics — built for intimate tables and grand celebrations.</span>
+          </h1>
+        </div>
+
+        <!-- 3D morphing dish spotlight ring -->
+        <div class="menu-spotlight" id="menuSpotlight">
+          <div class="menu-ring" id="menuRing"></div>
+          <div class="menu-spotlight__caption" id="spotlightCaption">
+            <span class="ms-cat">Chef's Signature</span>
+            <strong class="ms-name">Smoky Party Jollof &amp; Charred Chicken</strong>
+            <span class="ms-price">$28</span>
+          </div>
+        </div>
+
+        <!-- Morphing course filter pills -->
+        <div class="menu-filters" id="menuFilters" role="tablist" aria-label="Filter menu by course">
+          <button type="button" class="is-on" data-filter="all">All Courses</button>
+          <button type="button" data-filter="starters">Starters</button>
+          <button type="button" data-filter="mains">Mains</button>
+          <button type="button" data-filter="grills">Grills</button>
+          <button type="button" data-filter="platters">Platters</button>
+          <button type="button" data-filter="drinks">Drinks &amp; Sweet</button>
+          <i class="menu-filters__pill" id="filterPill"></i>
+        </div>
+      </section>
+
+      <!-- MORPHING DISH GRID -->
+      <section class="menu-grid-wrap">
+        <div class="menu-grid" id="menuGrid"></div>
+      </section>
+
+      <!-- MARQUEE CTA -->
+      <section class="start">
+        <h2 class="h1 center" data-reveal="words">Ready to taste your custom menu?</h2>
+        <div class="marquee" data-speed="1"><div class="marquee__track"><span>Quality caterers —&nbsp;</span><span>Quality caterers —&nbsp;</span><span>Quality caterers —&nbsp;</span><span>Quality caterers —&nbsp;</span></div></div>
+        <div class="marquee marquee--alt" data-speed="-1"><div class="marquee__track"><span>Capitol Catering —&nbsp;</span><span>Capitol Catering —&nbsp;</span><span>Capitol Catering —&nbsp;</span><span>Capitol Catering —&nbsp;</span></div></div>
+        <a class="btn btn--dark btn--l" href="/booking.html" data-btn><span class="btn__skin"></span><span class="btn__label">Book an event</span><span class="btn__arrow">→</span></a>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span class="footer__brand">capitol catering © 2026</span>
+      <nav class="footer__links"><a href="/" data-roll>Home</a><a href="/menu.html" data-roll>Menu</a><a href="/about.html" data-roll>About</a><a href="/booking.html" data-roll>Booking</a><a href="/contact.html" data-roll>Contact</a></nav>
+    </footer>
+  </div>
+
+  <!-- Morphing Dish Detail Modal -->
+  <div class="dish-modal" id="dishModal" aria-hidden="true">
+    <div class="dish-modal__backdrop" id="dishBackdrop"></div>
+    <div class="dish-modal__card" id="dishModalCard">
+      <button type="button" class="dish-modal__close" id="dishClose" aria-label="Close">✕</button>
+      <div class="dish-modal__media"><img id="dmImg" alt="" /></div>
+      <div class="dish-modal__body">
+        <span class="dm-cat" id="dmCat"></span>
+        <h2 class="dm-title" id="dmTitle"></h2>
+        <p class="dm-desc" id="dmDesc"></p>
+        <div class="dm-tags" id="dmTags"></div>
+        <div class="dm-foot">
+          <span class="dm-price" id="dmPrice"></span>
+          <button type="button" class="btn btn--dark" id="dmAdd" data-btn><span class="btn__skin"></span><span class="btn__label">Add to tasting</span><span class="btn__arrow">+</span></button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Tasting Tray Pill -->
+  <div class="tray-bar" id="trayBar" aria-hidden="true">
+    <span class="tray-bar__count" id="trayCount">0 dishes selected</span>
+    <a class="btn btn--dark btn--s" href="/booking.html" data-btn><span class="btn__skin"></span><span class="btn__label">Request quote</span><span class="btn__arrow">→</span></a>
+  </div>
+
+  <div class="scroll-ruler" id="ruler" aria-hidden="true"><canvas></canvas></div>
+  <script type="module" src="/src/menu.js"></script>
+</body>
+</html>

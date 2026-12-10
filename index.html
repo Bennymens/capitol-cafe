@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en" translate="no" class="is-loading">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#f5f5f7" />
+  <meta name="color-scheme" content="light" />
+  <title>Capitol Catering — Quality caterers for all occasions</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="description" content="Capitol Catering brings restaurant-grade dishes and bespoke hospitality to every occasion." />
+  <script>
+    history.scrollRestoration = 'manual';
+    matchMedia('(pointer: fine)').matches && document.documentElement.classList.add('has-ruler');
+  </script>
+  <noscript><style>.app-loader{display:none}[data-reveal]{visibility:visible}</style></noscript>
+</head>
+<body>
+  <!-- Loader -->
+  <div class="app-loader" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+    <div class="app-loader__ground"></div>
+    <div class="app-loader__mark"><canvas class="app-loader__canvas"></canvas></div>
+    <div class="app-loader__count" aria-hidden="true"></div>
+  </div>
+
+  <div id="app">
+    <header class="nav" id="nav">
+      <a class="nav__brand" href="#top" aria-label="Capitol Catering home">
+        <svg class="logo-mark" viewBox="0 0 120 100" aria-hidden="true">
+          <!-- Two-tone steam wisps -->
+          <path d="M51 35 C47 26, 51 16, 54 9 C54 18, 52 25, 55 34 Z" fill="#b86145" />
+          <path d="M56 38 C59 27, 63 18, 58 7 C57 18, 54 27, 56 38 Z" fill="#1d1d1f" />
+          <!-- Dark brown soup/sauce fill -->
+          <ellipse cx="52" cy="48" rx="22" ry="4.5" fill="#5b4336" />
+          <!-- Green gravy-boat / lamp bowl & spout -->
+          <path d="M10 43 C23 43, 35 45, 76 47 C77 65, 65 78, 49 78 C31 78, 20 62, 10 43 Z" fill="none" stroke="#1d1d1f" stroke-width="2.6" stroke-linejoin="round" />
+          <path d="M13 45 C23 64, 34 76, 50 76 C64 76, 74 66, 76 50 C71 67, 61 75, 49 75 C35 75, 24 63, 13 45 Z" fill="#1d1d1f" />
+          <!-- Terracotta S-curved handle -->
+          <path d="M77 52 C88 45, 95 51, 88 60 C82 67, 81 74, 87 79" fill="none" stroke="#b86145" stroke-width="3.6" stroke-linecap="round" />
+          <!-- Terracotta oval pedestal base -->
+          <ellipse cx="50" cy="86" rx="17" ry="5.5" fill="none" stroke="#b86145" stroke-width="2.6" />
+        </svg>
+        <span class="nav__word nav__word--capitol">
+          <span class="nav__cap">CAPITOL</span>
+          <span class="nav__cat">CATERING</span>
+        </span>
+      </a>
+      <nav class="nav__links" aria-label="Sections">
+        <a href="/menu.html" data-roll>Menu</a>
+        <a href="/about.html" data-roll>About</a>
+        <a href="/booking.html" data-roll>Booking</a>
+        <a href="/contact.html" data-roll>Contact</a>
+      </nav>
+      <div class="nav__actions">
+        <a class="nav__signin" href="/contact.html" data-roll>Hours</a>
+        <a class="btn btn--dark btn--s" href="/booking.html" data-btn><span class="btn__skin"></span><span class="btn__label">Book an event</span><span class="btn__arrow">→</span></a>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- HERO -->
+      <section class="hero">
+        <div class="hero__stage" aria-hidden="true">
+          <div class="hero__cards" id="heroCards"></div>
+          <div class="hero__glow"></div>
+        </div>
+        <h1 class="hero__title">
+          <span class="hero__g1" data-reveal="hero-chars">Plated with<br />care</span>
+          <span class="hero__g2" data-reveal="hero-chars">Now served<br /><span class="hero__paren">(<span class="hero__marquee" aria-label="warm"><span class="hero__marquee-track" aria-hidden="true"><span>warm</span><span>fresh</span><span>local</span><span>bold</span><span>warm</span><span>fresh</span><span>local</span><span>bold</span></span></span>)</span></span>
+        </h1>
+        <div class="hero__foot">
+          <p class="hero__note hero__note--1" data-reveal="hero-words">Capitol Catering brings restaurant-grade dishes to every table — from intimate dinners to grand galas</p>
+          <p class="hero__note hero__note--2" data-reveal="hero-words">Pick your courses. Tailor your menu. Served fresh on site</p>
+          <p class="hero__note hero__note--3" data-reveal="hero-words">Quality caterers for all occasions</p>
+        </div>
+        <div class="hero__split" id="heroSplit" aria-hidden="true">
+          <div class="hero__split-inner">
+            <h2 class="hero__split-title">Start with<br />the good<br />part</h2>
+            <div class="hero__split-notes">
+              <p class="hero__split-n1">Dozens of chef-crafted dishes and seasonal menus, prepared fresh.</p>
+              <p class="hero__split-n2">Pick your courses. Tailor every plate. Skip the stress of hosting</p>
+            </div>
+            <a class="btn btn--dark hero__split-cta" href="/menu.html" data-btn><span class="btn__skin"></span><span class="btn__label">Explore the menu</span><span class="btn__arrow">→</span></a>
+          </div>
+        </div>
+        <div class="hero__showcase" id="heroShowcase" aria-hidden="true">
+          <div class="showcase__ticks" id="showcaseTicks" aria-hidden="true"></div>
+          <ul class="showcase__list" id="showcaseList">
+            <li data-sc="0"><span class="sc__arrow">→</span><span class="sc__label">Starters</span></li>
+            <li data-sc="1"><span class="sc__arrow">→</span><span class="sc__label">Mains</span></li>
+            <li data-sc="2"><span class="sc__arrow">→</span><span class="sc__label">Grills</span></li>
+            <li data-sc="3"><span class="sc__arrow">→</span><span class="sc__label">Platters</span></li>
+            <li data-sc="4"><span class="sc__arrow">→</span><span class="sc__label">Sides</span></li>
+            <li data-sc="5"><span class="sc__arrow">→</span><span class="sc__label">Desserts</span></li>
+            <li data-sc="6"><span class="sc__arrow">→</span><span class="sc__label">Drinks</span></li>
+          </ul>
+        </div>
+        <div class="hero__banner" id="heroBanner" aria-hidden="true">
+          <p class="hero__banner-text" id="heroBannerText">Taste the craft. Skip the (ordinary) buffet.</p>
+        </div>
+        <div class="hero__distort" id="heroDistort" aria-hidden="true">
+          <h2 class="distort__title">Savor<br />every bite</h2>
+          <div class="distort__hud">
+            <div class="distort__modes" id="distortModes" role="group" aria-label="Distortion mode">
+              <button type="button" data-dmode="0">Off</button>
+              <button type="button" data-dmode="1">Flare</button>
+              <button type="button" data-dmode="2">Prism</button>
+              <button type="button" data-dmode="3" class="is-on">Bend</button>
+            </div>
+            <div class="distort__amt" id="distortAmt" title="Drag to adjust amount">
+              <i class="distort__fill" id="distortFill"></i>
+              <span class="distort__amt-label">Amount</span>
+              <output id="distortOut">141%</output>
+            </div>
+          </div>
+        </div>
+        <div class="devices__stage" id="devicesStage" aria-hidden="true"></div>
+        <div class="devices__copy" id="devicesCopy" aria-hidden="true">
+          <h2 class="devices__title">At every<br />→ occasion</h2>
+          <div class="devices__notes">
+            <p>Book a tasting. Plan your guest list. Track your menu from your phone.</p>
+            <p>From backyard gatherings to corporate galas, Capitol Catering brings the kitchen straight to your event.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- EXPORT / SERVICE -->
+      <section class="export">
+        <h2 class="h1 center" data-reveal="words">Crafted once. Served everywhere</h2>
+        <div class="export__card" id="jelly">
+          <div class="export__ring"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44" /><circle id="ring" cx="50" cy="50" r="44" /></svg><span id="ringText">0%</span></div>
+          <div class="export__pills"><span>Buffet</span><span>Plated</span><span>Family</span><span>VIP</span></div>
+          <p>Drag me. Warm from the kitchen.</p>
+        </div>
+      </section>
+
+      <!-- PRICING / PACKAGES -->
+      <section class="pricing" id="pricing">
+        <header class="section-head section-head--c">
+          <h2 class="h1 center" data-reveal="words">Try a tasting before you book your event</h2>
+          <div class="toggle" id="toggle"><button class="is-on" data-bill="month">Per Guest</button><button data-bill="year">Full Event</button><i></i></div>
+        </header>
+        <div class="plans" id="plans">
+          <article class="plan"><h3>Intimate</h3><p class="price"><span class="cur">$</span><span class="digits" data-m="28" data-y="450"></span></p><ul><li>3-course menu</li><li>Up to 25 guests</li><li>Setup &amp; tableware</li></ul><a class="btn btn--light" href="/booking.html" data-btn><span class="btn__skin"></span><span class="btn__label">Inquire</span></a></article>
+          <article class="plan plan--hot"><h3>Signature</h3><p class="price"><span class="cur">$</span><span class="digits" data-m="48" data-y="1200"></span><span class="per">/ea</span></p><ul><li>5-course chef menu</li><li>Live carving station</li><li>Dedicated servers</li></ul><a class="btn btn--dark" href="/booking.html" data-btn><span class="btn__skin"></span><span class="btn__label">Book Signature</span></a></article>
+          <article class="plan"><h3>Gala</h3><p class="price"><span class="cur">$</span><span class="digits" data-m="85" data-y="2800"></span><span class="per">/ea</span></p><ul><li>Full custom tasting</li><li>Bar &amp; sommelier</li><li>Full-service staff</li></ul><a class="btn btn--light" href="/contact.html" data-btn><span class="btn__skin"></span><span class="btn__label">Contact</span></a></article>
+        </div>
+      </section>
+
+      <!-- START -->
+      <section class="start" id="contact">
+        <h2 class="h1 center" data-reveal="words">Bring your guests. We'll handle the table</h2>
+        <div class="marquee" data-speed="1"><div class="marquee__track"><span>Quality caterers —&nbsp;</span><span>Quality caterers —&nbsp;</span><span>Quality caterers —&nbsp;</span><span>Quality caterers —&nbsp;</span></div></div>
+        <div class="marquee marquee--alt" data-speed="-1"><div class="marquee__track"><span>Capitol Catering —&nbsp;</span><span>Capitol Catering —&nbsp;</span><span>Capitol Catering —&nbsp;</span><span>Capitol Catering —&nbsp;</span></div></div>
+        <a class="btn btn--dark btn--l" href="/booking.html" data-btn><span class="btn__skin"></span><span class="btn__label">Book your event</span><span class="btn__arrow">→</span></a>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span class="footer__brand">capitol catering © 2026</span>
+      <nav class="footer__links"><a href="/menu.html" data-roll>Menu</a><a href="/about.html" data-roll>About</a><a href="/booking.html" data-roll>Booking</a><a href="/contact.html" data-roll>Contact</a></nav>
+    </footer>
+  </div>
+
+  <div class="scroll-ruler" id="ruler" aria-hidden="true"><canvas></canvas></div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

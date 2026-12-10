@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en" translate="no">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#f5f5f7" />
+  <meta name="color-scheme" content="light" />
+  <title>Book an Event — Capitol Catering</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="description" content="Book Capitol Catering for your wedding, gala, private dinner, or corporate event." />
+  <script>
+    history.scrollRestoration = 'manual';
+    matchMedia('(pointer: fine)').matches && document.documentElement.classList.add('has-ruler');
+  </script>
+</head>
+<body class="has-glass-bg">
+  <!-- Ambient blurred glassy backdrop (matches homepage light-blur feel) -->
+  <div class="glass-ambient" id="glassAmbient" aria-hidden="true">
+    <i class="ga-orb ga-orb--a"></i>
+    <i class="ga-orb ga-orb--b"></i>
+    <i class="ga-orb ga-orb--c"></i>
+    <div class="ga-veil"></div>
+  </div>
+
+  <div id="app">
+    <header class="nav is-in" id="nav">
+      <a class="nav__brand" href="/" aria-label="Capitol Catering home">
+        <svg class="logo-mark" viewBox="0 0 120 100" aria-hidden="true">
+          <path d="M51 35 C47 26, 51 16, 54 9 C54 18, 52 25, 55 34 Z" fill="#b86145" />
+          <path d="M56 38 C59 27, 63 18, 58 7 C57 18, 54 27, 56 38 Z" fill="#1d1d1f" />
+          <ellipse cx="52" cy="48" rx="22" ry="4.5" fill="#5b4336" />
+          <path d="M10 43 C23 43, 35 45, 76 47 C77 65, 65 78, 49 78 C31 78, 20 62, 10 43 Z" fill="none" stroke="#1d1d1f" stroke-width="2.6" stroke-linejoin="round" />
+          <path d="M13 45 C23 64, 34 76, 50 76 C64 76, 74 66, 76 50 C71 67, 61 75, 49 75 C35 75, 24 63, 13 45 Z" fill="#1d1d1f" />
+          <path d="M77 52 C88 45, 95 51, 88 60 C82 67, 81 74, 87 79" fill="none" stroke="#b86145" stroke-width="3.6" stroke-linecap="round" />
+          <ellipse cx="50" cy="86" rx="17" ry="5.5" fill="none" stroke="#b86145" stroke-width="2.6" />
+        </svg>
+        <span class="nav__word nav__word--capitol">
+          <span class="nav__cap">CAPITOL</span>
+          <span class="nav__cat">CATERING</span>
+        </span>
+      </a>
+      <nav class="nav__links" aria-label="Sections">
+        <a href="/menu.html" data-roll>Menu</a>
+        <a href="/about.html" data-roll>About</a>
+        <a href="/booking.html" data-roll>Booking</a>
+        <a href="/contact.html" data-roll>Contact</a>
+      </nav>
+      <div class="nav__actions">
+        <a class="nav__signin" href="/contact.html" data-roll>Hours</a>
+        <a class="btn btn--dark btn--s" href="/booking.html" data-btn><span class="btn__skin"></span><span class="btn__label">Book an event</span><span class="btn__arrow">→</span></a>
+      </div>
+    </header>
+
+    <main class="subpage">
+      <section class="subpage__hero">
+        <h1 class="subpage__title">
+          <span data-reveal="hero-chars">Book an<br />Event</span>
+          <span class="subpage__sub" data-reveal="hero-words">Choose your service style, package, and guest count — we’ll bring the Capitol kitchen to your celebration.</span>
+        </h1>
+      </section>
+
+      <section class="booking-wrap">
+        <div class="booking-grid">
+          <!-- Left: Glassy Event Builder -->
+          <div class="booking-config">
+            <div class="sh-card sh-card--glass bk-block">
+              <span class="bk-label">01 · Service style</span>
+              <div class="bk-pills" id="stylePills">
+                <button type="button" class="is-on" data-style="Plated">Plated</button>
+                <button type="button" data-style="Buffet">Buffet</button>
+                <button type="button" data-style="Family Style">Family Style</button>
+                <button type="button" data-style="Cocktail Reception">Cocktail</button>
+                <i class="bk-pills__bg" id="stylePillBg"></i>
+              </div>
+            </div>
+
+            <div class="sh-card sh-card--glass bk-block">
+              <span class="bk-label">02 · Select package</span>
+              <div class="bk-pkgs" id="pkgCards">
+                <button type="button" class="bk-pkg" data-pkg="Intimate" data-rate="28">
+                  <strong>Intimate</strong>
+                  <span>$28 / guest</span>
+                  <small>3-course menu · Setup included</small>
+                </button>
+                <button type="button" class="bk-pkg is-on" data-pkg="Signature" data-rate="48">
+                  <strong>Signature</strong>
+                  <span>$48 / guest</span>
+                  <small>5-course chef menu · Dedicated servers</small>
+                </button>
+                <button type="button" class="bk-pkg" data-pkg="Gala" data-rate="85">
+                  <strong>Gala</strong>
+                  <span>$85 / guest</span>
+                  <small>Full custom tasting · Bar &amp; staff</small>
+                </button>
+              </div>
+            </div>
+
+            <div class="sh-card sh-card--glass bk-block">
+              <div class="bk-row">
+                <span class="bk-label">03 · Guest count</span>
+                <output class="bk-guests-val" id="guestOut">45 guests</output>
+              </div>
+              <input class="bk-range" id="guestRange" type="range" min="10" max="250" step="5" value="45" />
+            </div>
+
+            <div class="sh-card sh-card--glass bk-block">
+              <span class="bk-label">04 · Featured courses for your event</span>
+              <div class="bk-chips" id="dishChips">
+                <button type="button" class="is-on">Smoky Party Jollof</button>
+                <button type="button" class="is-on">Accra Waakye Bowl</button>
+                <button type="button">Charcoal Suya Skewers</button>
+                <button type="button">Ginger Kelewele</button>
+                <button type="button">Grand Buffet Spread</button>
+                <button type="button">Plantain Tartlet</button>
+                <button type="button" class="is-on">Hibiscus Sobolo</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Frosted Glass shadcn Form Card -->
+          <div class="sh-card sh-card--glass booking-form-card" id="bookingCard">
+            <div class="bk-summary">
+              <div class="bk-summary__img"><img id="sumImg" src="/cards/dish-6.jpg" alt="Capitol Catering spread" /></div>
+              <div class="bk-summary__meta">
+                <span class="sh-badge" id="sumMeta">Signature · Plated · 45 guests</span>
+                <strong class="bk-total"><span class="cur">$</span><span class="digits" id="sumDigits"></span><small> est.</small></strong>
+              </div>
+            </div>
+
+            <div class="sh-separator"></div>
+
+            <form class="sub-form" id="bookingForm">
+              <div class="field-row">
+                <div class="sh-field">
+                  <label class="sh-label" for="bkName">Full name</label>
+                  <input class="sh-input" id="bkName" type="text" required placeholder="Ama Mensah" />
+                </div>
+                <div class="sh-field">
+                  <label class="sh-label" for="bkEmail">Email address</label>
+                  <input class="sh-input" id="bkEmail" type="email" required placeholder="ama@example.com" />
+                </div>
+              </div>
+              <div class="field-row">
+                <div class="sh-field">
+                  <label class="sh-label" for="bkDate">Event date</label>
+                  <input class="sh-input" id="bkDate" type="date" required />
+                </div>
+                <div class="sh-field">
+                  <label class="sh-label" for="bkPhone">Phone number</label>
+                  <input class="sh-input" id="bkPhone" type="tel" placeholder="+233 24 000 0000" />
+                </div>
+              </div>
+              <div class="sh-field">
+                <label class="sh-label" for="bkVenue">Venue or location</label>
+                <input class="sh-input" id="bkVenue" type="text" placeholder="Tesano, Accra — Event Venue" />
+              </div>
+              <div class="sh-field">
+                <label class="sh-label" for="bkNotes">Event brief &amp; dietary notes</label>
+                <textarea class="sh-textarea" id="bkNotes" rows="3" placeholder="Tell us about your occasion, allergies, or preferred serving time..."></textarea>
+                <span class="sh-hint">We reply with a tailored proposal within 24 hours.</span>
+              </div>
+              <button type="submit" class="btn btn--dark btn--l sub-submit" data-btn><span class="btn__skin"></span><span class="btn__label">Confirm event request</span><span class="btn__arrow">→</span></button>
+            </form>
+
+            <div class="sub-done" id="bookingDone" aria-hidden="true">
+              <span class="sh-badge">✓ Event request received</span>
+              <h3>We’re preparing your event.</h3>
+              <p id="bookingDoneDesc"></p>
+              <button type="button" class="btn btn--light" id="bookingReset" data-btn><span class="btn__skin"></span><span class="btn__label">Edit request</span></button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="start">
+        <div class="marquee" data-speed="1"><div class="marquee__track"><span>Book an event —&nbsp;</span><span>Book an event —&nbsp;</span><span>Book an event —&nbsp;</span><span>Book an event —&nbsp;</span></div></div>
+        <div class="marquee marquee--alt" data-speed="-1"><div class="marquee__track"><span>Capitol Catering —&nbsp;</span><span>Capitol Catering —&nbsp;</span><span>Capitol Catering —&nbsp;</span><span>Capitol Catering —&nbsp;</span></div></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span class="footer__brand">capitol catering © 2026</span>
+      <nav class="footer__links"><a href="/" data-roll>Home</a><a href="/menu.html" data-roll>Menu</a><a href="/about.html" data-roll>About</a><a href="/booking.html" data-roll>Booking</a><a href="/contact.html" data-roll>Contact</a></nav>
+    </footer>
+  </div>
+  <div class="scroll-ruler" id="ruler" aria-hidden="true"><canvas></canvas></div>
+  <script type="module" src="/src/booking.js"></script>
+</body>
+</html>

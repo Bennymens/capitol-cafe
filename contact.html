@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en" translate="no">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#f5f5f7" />
+  <meta name="color-scheme" content="light" />
+  <title>Contact — Capitol Catering &amp; Logistics</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="description" content="Contact Capitol Catering &amp; Logistics in Tesano, Accra for private events, corporate catering, institutional canteens, and event logistics." />
+  <script>
+    history.scrollRestoration = 'manual';
+    matchMedia('(pointer: fine)').matches && document.documentElement.classList.add('has-ruler');
+  </script>
+</head>
+<body class="has-glass-bg">
+  <!-- Ambient blurred glassy backdrop (matches homepage light-blur feel) -->
+  <div class="glass-ambient" id="glassAmbient" aria-hidden="true">
+    <i class="ga-orb ga-orb--a"></i>
+    <i class="ga-orb ga-orb--b"></i>
+    <i class="ga-orb ga-orb--c"></i>
+    <div class="ga-veil"></div>
+  </div>
+
+  <div id="app">
+    <header class="nav is-in" id="nav">
+      <a class="nav__brand" href="/" aria-label="Capitol Catering home">
+        <svg class="logo-mark" viewBox="0 0 120 100" aria-hidden="true">
+          <path d="M51 35 C47 26, 51 16, 54 9 C54 18, 52 25, 55 34 Z" fill="#b86145" />
+          <path d="M56 38 C59 27, 63 18, 58 7 C57 18, 54 27, 56 38 Z" fill="#1d1d1f" />
+          <ellipse cx="52" cy="48" rx="22" ry="4.5" fill="#5b4336" />
+          <path d="M10 43 C23 43, 35 45, 76 47 C77 65, 65 78, 49 78 C31 78, 20 62, 10 43 Z" fill="none" stroke="#1d1d1f" stroke-width="2.6" stroke-linejoin="round" />
+          <path d="M13 45 C23 64, 34 76, 50 76 C64 76, 74 66, 76 50 C71 67, 61 75, 49 75 C35 75, 24 63, 13 45 Z" fill="#1d1d1f" />
+          <path d="M77 52 C88 45, 95 51, 88 60 C82 67, 81 74, 87 79" fill="none" stroke="#b86145" stroke-width="3.6" stroke-linecap="round" />
+          <ellipse cx="50" cy="86" rx="17" ry="5.5" fill="none" stroke="#b86145" stroke-width="2.6" />
+        </svg>
+        <span class="nav__word nav__word--capitol">
+          <span class="nav__cap">CAPITOL</span>
+          <span class="nav__cat">CATERING</span>
+        </span>
+      </a>
+      <nav class="nav__links" aria-label="Sections">
+        <a href="/menu.html" data-roll>Menu</a>
+        <a href="/about.html" data-roll>About</a>
+        <a href="/booking.html" data-roll>Booking</a>
+        <a href="/contact.html" data-roll>Contact</a>
+      </nav>
+      <div class="nav__actions">
+        <a class="nav__signin" href="/menu.html" data-roll>Menu</a>
+        <a class="btn btn--dark btn--s" href="/booking.html" data-btn><span class="btn__skin"></span><span class="btn__label">Book an event</span><span class="btn__arrow">→</span></a>
+      </div>
+    </header>
+
+    <main class="subpage">
+      <section class="subpage__hero">
+        <h1 class="subpage__title">
+          <span data-reveal="hero-chars">Get in<br />Touch</span>
+          <span class="subpage__sub" data-reveal="hero-words">Questions about private dining, corporate catering, or custom menus? Reach our hospitality team directly.</span>
+        </h1>
+      </section>
+
+      <section class="contact-wrap">
+        <div class="contact-grid">
+          <!-- Left: Frosted Glass Info Cards + 3D Morphing Photo Deck -->
+          <div class="contact-info">
+            <div class="ct-cards">
+              <button type="button" class="sh-card sh-card--glass ct-card" data-copy="hello@capitolcatering.com">
+                <span>Email</span>
+                <strong>hello@capitolcatering.com</strong>
+                <small>Tap to copy</small>
+              </button>
+              <button type="button" class="sh-card sh-card--glass ct-card" data-copy="+233 30 278 4410">
+                <span>Direct Line</span>
+                <strong>+233 30 278 4410</strong>
+                <small>Tap to copy</small>
+              </button>
+              <div class="sh-card sh-card--glass ct-card">
+                <span>Kitchen &amp; Operations</span>
+                <strong>Tesano, Accra, Ghana</strong>
+                <small>Catering &amp; logistics across Greater Accra</small>
+              </div>
+              <div class="sh-card sh-card--glass ct-card">
+                <span>Hours</span>
+                <strong>Tue – Sun · 8:00 AM – 10:30 PM</strong>
+                <small>Weekend event catering available</small>
+              </div>
+            </div>
+
+            <div class="ct-stack" id="ctStack">
+              <div class="ct-stack__card ct-stack__card--back"><img src="/cards/dish-1.jpg" alt="" /></div>
+              <div class="ct-stack__card ct-stack__card--mid"><img src="/cards/dish-5.jpg" alt="" /></div>
+              <div class="ct-stack__card ct-stack__card--front"><img id="ctFrontImg" src="/cards/dish-4.jpg" alt="Capitol Catering candlelit table" /></div>
+            </div>
+          </div>
+
+          <!-- Right: Frosted Glass shadcn Contact Form -->
+          <div class="sh-card sh-card--glass booking-form-card" id="contactCard">
+            <div class="bk-block">
+              <span class="bk-label">Inquiry topic</span>
+              <div class="bk-chips" id="topicChips">
+                <button type="button" class="is-on">Catering Inquiry</button>
+                <button type="button">Private Dining</button>
+                <button type="button">Corporate Events</button>
+                <button type="button">General</button>
+              </div>
+            </div>
+
+            <div class="sh-separator"></div>
+
+            <form class="sub-form" id="contactForm">
+              <div class="field-row">
+                <div class="sh-field">
+                  <label class="sh-label" for="ctName">Full name</label>
+                  <input class="sh-input" id="ctName" type="text" required placeholder="Kwame Boateng" />
+                </div>
+                <div class="sh-field">
+                  <label class="sh-label" for="ctEmail">Email address</label>
+                  <input class="sh-input" id="ctEmail" type="email" required placeholder="kwame@example.com" />
+                </div>
+              </div>
+              <div class="sh-field">
+                <label class="sh-label" for="ctPhone">Phone number</label>
+                <input class="sh-input" id="ctPhone" type="tel" placeholder="+233 24 000 0000" />
+                <span class="sh-hint">Optional — helpful if you’d like a quick callback.</span>
+              </div>
+              <div class="sh-field">
+                <label class="sh-label" for="ctMsg">Message</label>
+                <textarea class="sh-textarea" id="ctMsg" rows="4" required placeholder="Share your event date, guest count, or question..."></textarea>
+              </div>
+              <button type="submit" class="btn btn--dark btn--l sub-submit" data-btn><span class="btn__skin"></span><span class="btn__label">Send message</span><span class="btn__arrow">→</span></button>
+            </form>
+
+            <div class="sub-done" id="contactDone" aria-hidden="true">
+              <span class="sh-badge">✓ Message sent</span>
+              <h3>Thanks for reaching out.</h3>
+              <p>Our events &amp; hospitality desk will reply shortly. Ready to plan your date? Book directly on our event page.</p>
+              <a class="btn btn--dark" href="/booking.html" data-btn><span class="btn__skin"></span><span class="btn__label">Book an event</span><span class="btn__arrow">→</span></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="start">
+        <div class="marquee" data-speed="1"><div class="marquee__track"><span>Get in touch —&nbsp;</span><span>Get in touch —&nbsp;</span><span>Get in touch —&nbsp;</span><span>Get in touch —&nbsp;</span></div></div>
+        <div class="marquee marquee--alt" data-speed="-1"><div class="marquee__track"><span>Capitol Catering —&nbsp;</span><span>Capitol Catering —&nbsp;</span><span>Capitol Catering —&nbsp;</span><span>Capitol Catering —&nbsp;</span></div></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span class="footer__brand">capitol catering © 2026</span>
+      <nav class="footer__links"><a href="/" data-roll>Home</a><a href="/menu.html" data-roll>Menu</a><a href="/about.html" data-roll>About</a><a href="/booking.html" data-roll>Booking</a><a href="/contact.html" data-roll>Contact</a></nav>
+    </footer>
+  </div>
+  <div class="scroll-ruler" id="ruler" aria-hidden="true"><canvas></canvas></div>
+  <script type="module" src="/src/contact.js"></script>
+</body>
+</html>

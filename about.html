@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en" translate="no">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#f5f5f7" />
+  <meta name="color-scheme" content="light" />
+  <title>About — Capitol Catering &amp; Logistics</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="description" content="The story of Capitol Catering &amp; Logistics in Tesano, Accra — Ghanaian &amp; continental catering, corporate canteens, private events, and end-to-end event logistics." />
+  <script>
+    history.scrollRestoration = 'manual';
+    matchMedia('(pointer: fine)').matches && document.documentElement.classList.add('has-ruler');
+  </script>
+</head>
+<body class="has-glass-bg">
+  <!-- Ambient blurred glassy backdrop that morphs color at each story checkpoint -->
+  <div class="glass-ambient" id="glassAmbient" aria-hidden="true">
+    <i class="ga-orb ga-orb--a"></i>
+    <i class="ga-orb ga-orb--b"></i>
+    <i class="ga-orb ga-orb--c"></i>
+    <div class="ga-veil"></div>
+  </div>
+
+  <div id="app">
+    <header class="nav is-in" id="nav">
+      <a class="nav__brand" href="/" aria-label="Capitol Catering home">
+        <svg class="logo-mark" viewBox="0 0 120 100" aria-hidden="true">
+          <path d="M51 35 C47 26, 51 16, 54 9 C54 18, 52 25, 55 34 Z" fill="#b86145" />
+          <path d="M56 38 C59 27, 63 18, 58 7 C57 18, 54 27, 56 38 Z" fill="#1d1d1f" />
+          <ellipse cx="52" cy="48" rx="22" ry="4.5" fill="#5b4336" />
+          <path d="M10 43 C23 43, 35 45, 76 47 C77 65, 65 78, 49 78 C31 78, 20 62, 10 43 Z" fill="none" stroke="#1d1d1f" stroke-width="2.6" stroke-linejoin="round" />
+          <path d="M13 45 C23 64, 34 76, 50 76 C64 76, 74 66, 76 50 C71 67, 61 75, 49 75 C35 75, 24 63, 13 45 Z" fill="#1d1d1f" />
+          <path d="M77 52 C88 45, 95 51, 88 60 C82 67, 81 74, 87 79" fill="none" stroke="#b86145" stroke-width="3.6" stroke-linecap="round" />
+          <ellipse cx="50" cy="86" rx="17" ry="5.5" fill="none" stroke="#b86145" stroke-width="2.6" />
+        </svg>
+        <span class="nav__word nav__word--capitol">
+          <span class="nav__cap">CAPITOL</span>
+          <span class="nav__cat">CATERING</span>
+        </span>
+      </a>
+      <nav class="nav__links" aria-label="Sections">
+        <a href="/menu.html" data-roll>Menu</a>
+        <a href="/about.html" data-roll>About</a>
+        <a href="/booking.html" data-roll>Booking</a>
+        <a href="/contact.html" data-roll>Contact</a>
+      </nav>
+      <div class="nav__actions">
+        <a class="nav__signin" href="/contact.html" data-roll>Hours</a>
+        <a class="btn btn--dark btn--s" href="/booking.html" data-btn><span class="btn__skin"></span><span class="btn__label">Book an event</span><span class="btn__arrow">→</span></a>
+      </div>
+    </header>
+
+    <main>
+      <!-- PINNED FALLING-CARD STORY -->
+      <section class="about-stage" id="aboutStage">
+        <div class="about-stage__canvas" id="aboutCanvas" aria-hidden="true"></div>
+
+        <!-- 5 Checkpoints revealed as the single card falls & flips -->
+        <div class="about-cp about-cp--left is-first" data-cp="0">
+          <span class="sh-badge">01 · Tesano, Accra</span>
+          <h1 class="about-cp__title">Quality caterers<br />for all<br />occasions</h1>
+          <p class="about-cp__body">Based in Tesano, Accra, Capitol Catering &amp; Logistics brings together award-winning Ghanaian and continental catering with dependable, end-to-end event logistics across Greater Accra.</p>
+          <span class="about-cp__hint">Scroll to follow the story ↓</span>
+        </div>
+
+        <div class="about-cp about-cp--right" data-cp="1">
+          <span class="sh-badge">02 · Ghanaian &amp; Continental</span>
+          <h2 class="about-cp__title">Honest fire.<br />Generous<br />craft</h2>
+          <p class="about-cp__body">From smoky party Jollof, Accra Waakye, and charcoal-grilled suya to refined continental mains and handcrafted small chops — every tray is cooked fresh in small batches to hold its heat and aroma.</p>
+        </div>
+
+        <div class="about-cp about-cp--left" data-cp="2">
+          <span class="sh-badge">03 · Corporate &amp; Institutional</span>
+          <h2 class="about-cp__title">Built for<br />teams &amp;<br />institutions</h2>
+          <p class="about-cp__body">Beyond weddings and private celebrations, we power daily corporate meals, executive conferences, and institutional &amp; school canteens with strict hygiene standards and punctual scheduling.</p>
+        </div>
+
+        <div class="about-cp about-cp--right" data-cp="3">
+          <span class="sh-badge">04 · Full-Scale Logistics</span>
+          <h2 class="about-cp__title">Kitchen to<br />venue, on<br />the dot</h2>
+          <p class="about-cp__body">Whether it’s an intimate Tesano family dinner or a 250+ guest corporate gala across Accra, our logistics crew handles temperature-controlled transport, mobile chafing stations, tableware, and uniformed servers.</p>
+        </div>
+
+        <div class="about-cp about-cp--center" data-cp="4">
+          <span class="sh-badge">05 · Capitol Catering &amp; Logistics</span>
+          <h2 class="about-cp__title about-cp__title--diff">Ready to set<br />the table?</h2>
+          <div class="about-cp__actions">
+            <a class="btn btn--dark btn--l" href="/booking.html" data-btn><span class="btn__skin"></span><span class="btn__label">Book an event</span><span class="btn__arrow">→</span></a>
+            <a class="btn btn--light btn--l" href="/menu.html" data-btn><span class="btn__skin"></span><span class="btn__label">Explore the menu</span></a>
+          </div>
+        </div>
+
+        <!-- Checkpoint progress pill -->
+        <div class="about-dots" id="aboutDots" aria-label="Story checkpoints">
+          <button type="button" class="is-on" data-jump="0">01</button>
+          <button type="button" data-jump="1">02</button>
+          <button type="button" data-jump="2">03</button>
+          <button type="button" data-jump="3">04</button>
+          <button type="button" data-jump="4">05</button>
+        </div>
+      </section>
+
+      <!-- CAPITOL AT A GLANCE (frosted glass details) -->
+      <section class="about-details" id="aboutDetails">
+        <div class="about-stats">
+          <div class="sh-card sh-card--glass about-stat"><span>Headquarters</span><strong>Tesano, Accra</strong><small>Serving Greater Accra &amp; beyond</small></div>
+          <div class="sh-card sh-card--glass about-stat"><span>Recognition</span><strong>Catering Services of the Year</strong><small>Women’s Choice Awards Ghana honoree</small></div>
+          <div class="sh-card sh-card--glass about-stat"><span>Event Scale</span><strong>15 – 250+ Guests</strong><small>Private events, weddings &amp; corporate galas</small></div>
+          <div class="sh-card sh-card--glass about-stat"><span>Operations</span><strong>Catering &amp; Logistics</strong><small>Kitchen, fleet, serviceware &amp; staffing</small></div>
+        </div>
+
+        <div class="about-pillars">
+          <article class="sh-card sh-card--glass about-pillar">
+            <span class="sh-badge">Culinary</span>
+            <h3>Ghanaian &amp; Continental Menus</h3>
+            <p>Tailored menus uniting smoky Ghanaian Jollof, Waakye, red-red, and charcoal grills with continental favorites, grazing platters, pastries, and chilled house drinks.</p>
+          </article>
+          <article class="sh-card sh-card--glass about-pillar">
+            <span class="sh-badge">Events</span>
+            <h3>Weddings &amp; Private Celebrations</h3>
+            <p>Thoughtfully paced service for traditional engagements, white weddings, anniversaries, and milestone birthdays — styled with hammered brass chafers and warm hospitality.</p>
+          </article>
+          <article class="sh-card sh-card--glass about-pillar">
+            <span class="sh-badge">Institutional</span>
+            <h3>Corporate &amp; Canteen Management</h3>
+            <p>Reliable daily meal programs for offices, executive boardrooms, conferences, and school or institutional canteens — balanced, nutritious, and delivered right on schedule.</p>
+          </article>
+          <article class="sh-card sh-card--glass about-pillar">
+            <span class="sh-badge">Logistics</span>
+            <h3>End-to-End Event Support</h3>
+            <p>Quality caterers for all occasions: complete menu planning, temperature-controlled transport from Tesano, mobile kitchen setup, tableware, and attentive on-site servers.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- CLOSING MARQUEE -->
+      <section class="start">
+        <div class="marquee" data-speed="1"><div class="marquee__track"><span>Quality caterers —&nbsp;</span><span>Quality caterers —&nbsp;</span><span>Quality caterers —&nbsp;</span><span>Quality caterers —&nbsp;</span></div></div>
+        <div class="marquee marquee--alt" data-speed="-1"><div class="marquee__track"><span>Capitol Catering —&nbsp;</span><span>Capitol Catering —&nbsp;</span><span>Capitol Catering —&nbsp;</span><span>Capitol Catering —&nbsp;</span></div></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span class="footer__brand">capitol catering © 2026</span>
+      <nav class="footer__links"><a href="/" data-roll>Home</a><a href="/menu.html" data-roll>Menu</a><a href="/about.html" data-roll>About</a><a href="/booking.html" data-roll>Booking</a><a href="/contact.html" data-roll>Contact</a></nav>
+    </footer>
+  </div>
+  <div class="scroll-ruler" id="ruler" aria-hidden="true"><canvas></canvas></div>
+  <script type="module" src="/src/about.js"></script>
+</body>
+</html>
