@@ -2,7 +2,7 @@ import '@fontsource-variable/inter-tight';
 import './style.css';
 import { gsap } from 'gsap';
 import Lenis from 'lenis';
-import { split, initRollLinks, initButtons, reduced } from './ui.js';
+import { split, initRollLinks, initButtons, initMobileNav, reduced } from './ui.js';
 import { initRuler } from './ruler.js';
 
 const lenis = new Lenis({ lerp: 0.1, smoothWheel: !reduced });
@@ -11,6 +11,7 @@ gsap.ticker.lagSmoothing(0);
 
 initRollLinks();
 initButtons();
+initMobileNav(lenis);
 initRuler(lenis);
 
 document.querySelectorAll('[data-reveal]').forEach((el) => {

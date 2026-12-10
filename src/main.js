@@ -3,7 +3,7 @@ import './style.css';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Lenis from 'lenis';
-import { split, initRollLinks, initButtons, reduced } from './ui.js';
+import { split, initRollLinks, initButtons, initMobileNav, reduced } from './ui.js';
 import { runLoader } from './loader.js';
 import { initRuler } from './ruler.js';
 import { initHeroStage } from './heroStage.js';
@@ -30,6 +30,7 @@ document.querySelectorAll('a[href^="#"]').forEach((a) => {
 
 initRollLinks();
 initButtons();
+initMobileNav(lenis);
 
 /* hero flyers + seamless 3D phones stage inside one continuous pinned viewport (zero divider seam) */
 const heroStage = initHeroStage(document.getElementById('heroCards'), { reduced });

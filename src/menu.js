@@ -3,7 +3,7 @@ import './style.css';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Lenis from 'lenis';
-import { split, initRollLinks, initButtons, reduced } from './ui.js';
+import { split, initRollLinks, initButtons, initMobileNav, reduced } from './ui.js';
 import { initRuler } from './ruler.js';
 
 gsap.registerPlugin(ScrollTrigger);
@@ -16,6 +16,7 @@ gsap.ticker.lagSmoothing(0);
 
 initRollLinks();
 initButtons();
+initMobileNav(lenis);
 initRuler(lenis);
 
 /* ---------- menu catalog ---------- */

@@ -47,6 +47,11 @@
       </nav>
       <div class="nav__actions">
         <a class="nav__signin" href="/contact.html" data-roll>Hours</a>
+        <button class="nav__burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
+          <span class="nav__burger-line"></span>
+          <span class="nav__burger-line"></span>
+          <span class="nav__burger-line"></span>
+        </button>
         <a class="btn btn--dark btn--s" href="/booking.html" data-btn><span class="btn__skin"></span><span class="btn__label">Book an event</span><span class="btn__arrow">→</span></a>
       </div>
     </header>
@@ -56,7 +61,7 @@
       <section class="about-stage" id="aboutStage">
         <div class="about-stage__canvas" id="aboutCanvas" aria-hidden="true"></div>
 
-        <!-- 5 Checkpoints revealed as the single card falls & flips -->
+        <!-- 13 Checkpoints revealed as the single card falls & flips -->
         <div class="about-cp about-cp--left is-first" data-cp="0">
           <span class="sh-badge">01 · Tesano, Accra</span>
           <h1 class="about-cp__title">Quality caterers<br />for all<br />occasions</h1>
@@ -82,8 +87,179 @@
           <p class="about-cp__body">Whether it’s an intimate Tesano family dinner or a 250+ guest corporate gala across Accra, our logistics crew handles temperature-controlled transport, mobile chafing stations, tableware, and uniformed servers.</p>
         </div>
 
-        <div class="about-cp about-cp--center" data-cp="4">
-          <span class="sh-badge">05 · Capitol Catering &amp; Logistics</span>
+        <!-- 05: Headquarters (Location Pin) -->
+        <div class="about-cp about-cp--left" data-cp="4" data-icon="pin">
+          <div class="about-cp__eyebrow">
+            <span class="about-icon about-icon--pin" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none">
+                <ellipse class="ic-ripple" cx="24" cy="40" rx="11" ry="3.5" stroke="#b86145" stroke-width="2" />
+                <g class="ic-pin-body">
+                  <path d="M24 6C16.82 6 11 11.82 11 19C11 28.5 24 39 24 39C24 39 37 28.5 37 19C37 11.82 31.18 6 24 6Z" fill="#b86145" stroke="#1d1d1f" stroke-width="2.2" stroke-linejoin="round" />
+                  <circle cx="24" cy="19" r="5" fill="#f5f5f7" stroke="#1d1d1f" stroke-width="2" />
+                </g>
+              </svg>
+            </span>
+            <span class="sh-badge">05 · Headquarters</span>
+          </div>
+          <h2 class="about-cp__title">Tesano,<br />Accra</h2>
+          <p class="about-cp__body">Serving Greater Accra &amp; beyond</p>
+        </div>
+
+        <!-- 06: Recognition (Medal) -->
+        <div class="about-cp about-cp--right" data-cp="5" data-icon="medal">
+          <div class="about-cp__eyebrow">
+            <span class="about-icon about-icon--medal" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none">
+                <g class="ic-medal-body">
+                  <path d="M16 6L22 20H26L32 6H27L24 14L21 6H16Z" fill="#b86145" stroke="#1d1d1f" stroke-width="2" stroke-linejoin="round" />
+                  <circle cx="24" cy="30" r="11" fill="#e5b454" stroke="#1d1d1f" stroke-width="2.2" />
+                  <circle cx="24" cy="30" r="7.5" fill="none" stroke="#1d1d1f" stroke-width="1.4" stroke-dasharray="2 2" />
+                  <path d="M24 24.5L25.6 28L29.4 28.5L26.6 31.1L27.3 34.9L24 33L20.7 34.9L21.4 31.1L18.6 28.5L22.4 28L24 24.5Z" fill="#1d1d1f" />
+                </g>
+              </svg>
+            </span>
+            <span class="sh-badge">06 · Recognition</span>
+          </div>
+          <h2 class="about-cp__title">Catering Services<br />of the Year</h2>
+          <p class="about-cp__body">Women’s Choice Awards Ghana honoree</p>
+        </div>
+
+        <!-- 07: Event Scale (Guests) -->
+        <div class="about-cp about-cp--left" data-cp="6" data-icon="guests">
+          <div class="about-cp__eyebrow">
+            <span class="about-icon about-icon--guests" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none">
+                <g class="ic-guests-side">
+                  <circle cx="13" cy="18" r="4" stroke="#1d1d1f" stroke-width="2.2" />
+                  <path d="M6 34C6 29.5 9.1 26.5 13 26.5C15 26.5 16.7 27.3 18 28.5" stroke="#1d1d1f" stroke-width="2.2" stroke-linecap="round" />
+                  <circle cx="35" cy="18" r="4" stroke="#1d1d1f" stroke-width="2.2" />
+                  <path d="M42 34C42 29.5 38.9 26.5 35 26.5C33 26.5 31.3 27.3 30 28.5" stroke="#1d1d1f" stroke-width="2.2" stroke-linecap="round" />
+                </g>
+                <g class="ic-guests-main">
+                  <circle cx="24" cy="15" r="5" fill="#b86145" stroke="#1d1d1f" stroke-width="2.2" />
+                  <path d="M14 37C14 31.5 18.5 27.5 24 27.5C29.5 27.5 34 31.5 34 37" fill="#f5f5f7" stroke="#1d1d1f" stroke-width="2.2" stroke-linecap="round" />
+                </g>
+              </svg>
+            </span>
+            <span class="sh-badge">07 · Event Scale</span>
+          </div>
+          <h2 class="about-cp__title">15 – 250+<br />Guests</h2>
+          <p class="about-cp__body">Private events, weddings &amp; corporate galas</p>
+        </div>
+
+        <!-- 08: Operations (Gears) -->
+        <div class="about-cp about-cp--right" data-cp="7" data-icon="operations">
+          <div class="about-cp__eyebrow">
+            <span class="about-icon about-icon--operations" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none">
+                <g class="ic-gear-a">
+                  <circle cx="20" cy="26" r="8" fill="#f5f5f7" stroke="#1d1d1f" stroke-width="2.2" />
+                  <circle cx="20" cy="26" r="3" fill="#b86145" />
+                  <path d="M20 14V17M20 35V38M8 26H11M29 26H32M11.5 17.5L13.7 19.7M26.3 32.3L28.5 34.5M28.5 17.5L26.3 19.7M13.7 32.3L11.5 34.5" stroke="#1d1d1f" stroke-width="2.2" stroke-linecap="round" />
+                </g>
+                <g class="ic-gear-b">
+                  <circle cx="34" cy="15" r="5" fill="#b86145" stroke="#1d1d1f" stroke-width="2" />
+                  <circle cx="34" cy="15" r="1.8" fill="#f5f5f7" />
+                  <path d="M34 7.5V9.5M34 20.5V22.5M26.5 15H28.5M39.5 15H41.5" stroke="#1d1d1f" stroke-width="2" stroke-linecap="round" />
+                </g>
+              </svg>
+            </span>
+            <span class="sh-badge">08 · Operations</span>
+          </div>
+          <h2 class="about-cp__title">Catering &amp;<br />Logistics</h2>
+          <p class="about-cp__body">Kitchen, fleet, serviceware &amp; staffing</p>
+        </div>
+
+        <!-- 09: Culinary (Cloche & Steam) -->
+        <div class="about-cp about-cp--left" data-cp="8" data-icon="culinary">
+          <div class="about-cp__eyebrow">
+            <span class="about-icon about-icon--culinary" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none">
+                <g class="ic-steam">
+                  <path d="M18 15C16.5 12.5 18 10 19 8" stroke="#b86145" stroke-width="2.2" stroke-linecap="round" />
+                  <path d="M24 14C22.5 11 24 8.5 25 6.5" stroke="#1d1d1f" stroke-width="2.2" stroke-linecap="round" />
+                  <path d="M30 15C28.5 12.5 30 10 31 8" stroke="#b86145" stroke-width="2.2" stroke-linecap="round" />
+                </g>
+                <g class="ic-cloche">
+                  <circle cx="24" cy="19" r="2.2" fill="#b86145" stroke="#1d1d1f" stroke-width="1.8" />
+                  <path d="M10 34C10 26.3 16.3 21 24 21C31.7 21 38 26.3 38 34H10Z" fill="#f5f5f7" stroke="#1d1d1f" stroke-width="2.2" stroke-linejoin="round" />
+                  <path d="M6 34H42" stroke="#1d1d1f" stroke-width="2.5" stroke-linecap="round" />
+                  <path d="M11 38H37" stroke="#b86145" stroke-width="2.2" stroke-linecap="round" />
+                </g>
+              </svg>
+            </span>
+            <span class="sh-badge">09 · Culinary</span>
+          </div>
+          <h2 class="about-cp__title">Ghanaian &amp;<br />Continental<br />Menus</h2>
+          <p class="about-cp__body">Tailored menus uniting smoky Ghanaian Jollof, Waakye, red-red, and charcoal grills with continental favorites, grazing platters, pastries, and chilled house drinks.</p>
+        </div>
+
+        <!-- 10: Events (Weddings & Celebrations) -->
+        <div class="about-cp about-cp--right" data-cp="9" data-icon="events">
+          <div class="about-cp__eyebrow">
+            <span class="about-icon about-icon--events" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none">
+                <g class="ic-sparkle">
+                  <path d="M24 6L25.5 10.5L30 12L25.5 13.5L24 18L22.5 13.5L18 12L22.5 10.5L24 6Z" fill="#b86145" />
+                </g>
+                <g class="ic-rings">
+                  <circle cx="19" cy="29" r="9" stroke="#1d1d1f" stroke-width="2.4" />
+                  <circle cx="29" cy="29" r="9" stroke="#b86145" stroke-width="2.4" />
+                </g>
+              </svg>
+            </span>
+            <span class="sh-badge">10 · Events</span>
+          </div>
+          <h2 class="about-cp__title">Weddings &amp;<br />Private<br />Celebrations</h2>
+          <p class="about-cp__body">Thoughtfully paced service for traditional engagements, white weddings, anniversaries, and milestone birthdays — styled with hammered brass chafers and warm hospitality.</p>
+        </div>
+
+        <!-- 11: Institutional (Corporate & Canteen) -->
+        <div class="about-cp about-cp--left" data-cp="10" data-icon="institutional">
+          <div class="about-cp__eyebrow">
+            <span class="about-icon about-icon--institutional" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none">
+                <g class="ic-building">
+                  <rect x="11" y="10" width="26" height="30" rx="2.5" fill="#f5f5f7" stroke="#1d1d1f" stroke-width="2.2" />
+                  <path d="M7 40H41" stroke="#1d1d1f" stroke-width="2.4" stroke-linecap="round" />
+                  <rect x="16" y="15" width="4.5" height="4.5" rx="0.8" fill="#b86145" />
+                  <rect x="27.5" y="15" width="4.5" height="4.5" rx="0.8" fill="#1d1d1f" />
+                  <rect x="16" y="23" width="4.5" height="4.5" rx="0.8" fill="#1d1d1f" />
+                  <rect x="27.5" y="23" width="4.5" height="4.5" rx="0.8" fill="#b86145" />
+                  <path d="M21 40V32.5C21 31.4 21.9 30.5 23 30.5H25C26.1 30.5 27 31.4 27 32.5V40" stroke="#1d1d1f" stroke-width="2.2" />
+                </g>
+              </svg>
+            </span>
+            <span class="sh-badge">11 · Institutional</span>
+          </div>
+          <h2 class="about-cp__title">Corporate &amp;<br />Canteen<br />Management</h2>
+          <p class="about-cp__body">Reliable daily meal programs for offices, executive boardrooms, conferences, and school or institutional canteens — balanced, nutritious, and delivered right on schedule.</p>
+        </div>
+
+        <!-- 12: Logistics (End-to-End Support Van) -->
+        <div class="about-cp about-cp--right" data-cp="11" data-icon="logistics">
+          <div class="about-cp__eyebrow">
+            <span class="about-icon about-icon--logistics" aria-hidden="true">
+              <svg viewBox="0 0 64 44" fill="none">
+                <path d="M8 12C8 9.8 9.8 8 12 8H39V31H8V12Z" fill="#f5f5f7" stroke="#1d1d1f" stroke-width="2.4" stroke-linejoin="round" />
+                <path d="M39 14H49L56 21.5V31H39V14Z" fill="#b86145" stroke="#1d1d1f" stroke-width="2.4" stroke-linejoin="round" />
+                <path d="M43 17.5H48L52.5 22H43V17.5Z" fill="#f5f5f7" stroke="#1d1d1f" stroke-width="1.6" stroke-linejoin="round" />
+                <path d="M14 15H32M14 20.5H27" stroke="#b86145" stroke-width="2.2" stroke-linecap="round" />
+                <circle cx="19" cy="32" r="5.2" fill="#1d1d1f" />
+                <circle cx="19" cy="32" r="2" fill="#f5f5f7" />
+                <circle cx="47" cy="32" r="5.2" fill="#1d1d1f" />
+                <circle cx="47" cy="32" r="2" fill="#f5f5f7" />
+              </svg>
+            </span>
+            <span class="sh-badge">12 · Logistics</span>
+          </div>
+          <h2 class="about-cp__title">End-to-End<br />Event<br />Support</h2>
+          <p class="about-cp__body">Quality caterers for all occasions: complete menu planning, temperature-controlled transport from Tesano, mobile kitchen setup, tableware, and attentive on-site servers.</p>
+        </div>
+
+        <!-- 13: Finale -->
+        <div class="about-cp about-cp--center" data-cp="12">
+          <span class="sh-badge">13 · Capitol Catering &amp; Logistics</span>
           <h2 class="about-cp__title about-cp__title--diff">Ready to set<br />the table?</h2>
           <div class="about-cp__actions">
             <a class="btn btn--dark btn--l" href="/booking.html" data-btn><span class="btn__skin"></span><span class="btn__label">Book an event</span><span class="btn__arrow">→</span></a>
@@ -98,39 +274,14 @@
           <button type="button" data-jump="2">03</button>
           <button type="button" data-jump="3">04</button>
           <button type="button" data-jump="4">05</button>
-        </div>
-      </section>
-
-      <!-- CAPITOL AT A GLANCE (frosted glass details) -->
-      <section class="about-details" id="aboutDetails">
-        <div class="about-stats">
-          <div class="sh-card sh-card--glass about-stat"><span>Headquarters</span><strong>Tesano, Accra</strong><small>Serving Greater Accra &amp; beyond</small></div>
-          <div class="sh-card sh-card--glass about-stat"><span>Recognition</span><strong>Catering Services of the Year</strong><small>Women’s Choice Awards Ghana honoree</small></div>
-          <div class="sh-card sh-card--glass about-stat"><span>Event Scale</span><strong>15 – 250+ Guests</strong><small>Private events, weddings &amp; corporate galas</small></div>
-          <div class="sh-card sh-card--glass about-stat"><span>Operations</span><strong>Catering &amp; Logistics</strong><small>Kitchen, fleet, serviceware &amp; staffing</small></div>
-        </div>
-
-        <div class="about-pillars">
-          <article class="sh-card sh-card--glass about-pillar">
-            <span class="sh-badge">Culinary</span>
-            <h3>Ghanaian &amp; Continental Menus</h3>
-            <p>Tailored menus uniting smoky Ghanaian Jollof, Waakye, red-red, and charcoal grills with continental favorites, grazing platters, pastries, and chilled house drinks.</p>
-          </article>
-          <article class="sh-card sh-card--glass about-pillar">
-            <span class="sh-badge">Events</span>
-            <h3>Weddings &amp; Private Celebrations</h3>
-            <p>Thoughtfully paced service for traditional engagements, white weddings, anniversaries, and milestone birthdays — styled with hammered brass chafers and warm hospitality.</p>
-          </article>
-          <article class="sh-card sh-card--glass about-pillar">
-            <span class="sh-badge">Institutional</span>
-            <h3>Corporate &amp; Canteen Management</h3>
-            <p>Reliable daily meal programs for offices, executive boardrooms, conferences, and school or institutional canteens — balanced, nutritious, and delivered right on schedule.</p>
-          </article>
-          <article class="sh-card sh-card--glass about-pillar">
-            <span class="sh-badge">Logistics</span>
-            <h3>End-to-End Event Support</h3>
-            <p>Quality caterers for all occasions: complete menu planning, temperature-controlled transport from Tesano, mobile kitchen setup, tableware, and attentive on-site servers.</p>
-          </article>
+          <button type="button" data-jump="5">06</button>
+          <button type="button" data-jump="6">07</button>
+          <button type="button" data-jump="7">08</button>
+          <button type="button" data-jump="8">09</button>
+          <button type="button" data-jump="9">10</button>
+          <button type="button" data-jump="10">11</button>
+          <button type="button" data-jump="11">12</button>
+          <button type="button" data-jump="12">13</button>
         </div>
       </section>
 

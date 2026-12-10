@@ -129,3 +129,73 @@ export function initButtons(root = document) {
     addEventListener('pointerup', () => gsap.to(skin, { scale: 1, duration: 0.6, ease: 'elastic.out(1, 0.4)' }));
   });
 }
+
+/** Mobile hamburger navigation drawer: replaces "Hours" link on mobile viewports (<= 760px). */
+export function initMobileNav(lenis) {
+  const burger = document.querySelector('.nav__burger');
+  if (!burger) return;
+
+  const links = [
+    { label: 'Home', href: '/' },
+    { label: 'Menu', href: '/menu.html' },
+    { label: 'About', href: '/about.html' },
+    { label: 'Booking', href: '/booking.html' },
+    { label: 'Contact & Hours', href: '/contact.html' },
+  ];
+
+  const currentPath = location.pathname.replace(/\/index\.html$/, '/') || '/';
+
+  const drawer = document.createElement('div');
+  drawer.className = 'mobile-nav';
+  drawer.id = 'mobileNav';
+  drawer.setAttribute('aria-hidden', 'true');
+  drawer.innerHTML = `
+    <div class="mobile-nav__backdrop" data-close-menu></div>
+    <div class="mobile-nav__panel" role="dialog" aria-modal="true" aria-label="Site navigation">
+      <nav class="mobile-nav__list" aria-label="Mobile navigation">
+        ${links
+          .map((item) => {
+            const isCurrent = item.href === currentPath;
+            return `<a class="mobile-nav__link" href="${item.href}"${isCurrent ? ' aria-current="page"' : ''}><span>${item.label}</span><span aria-hidden="true">→</span></a>`;
+          })
+          .join('')}
+      </nav>
+      <div class="mobile-nav__meta">
+        <span>Hours</span>
+        <strong>Tue – Sun · 8:00 AM – 10:30 PM</strong>
+        <span>Tesano, Accra, Ghana</span>
+      </div>
+    </div>
+  `;
+  document.body.append(drawer);
+
+  let isOpen = false;
+  const setOpen = (next) => {
+    if (isOpen === next) return;
+    isOpen = next;
+    burger.classList.toggle('is-open', isOpen);
+    burger.setAttribute('aria-expanded', String(isOpen));
+    burger.setAttribute('aria-label', isOpen ? 'Close menu' : 'Open menu');
+    drawer.classList.toggle('is-open', isOpen);
+    drawer.setAttribute('aria-hidden', String(!isOpen));
+    document.documentElement.classList.toggle('is-menu-open', isOpen);
+    if (lenis) {
+      if (isOpen) lenis.stop();
+      else if (!document.documentElement.classList.contains('is-loading')) lenis.start();
+    }
+  };
+
+  burger.addEventListener('click', () => setOpen(!isOpen));
+  drawer.addEventListener('click', (e) => {
+    if (e.target.closest('[data-close-menu]') || e.target.closest('.mobile-nav__link')) {
+      setOpen(false);
+    }
+  });
+  addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && isOpen) setOpen(false);
+  });
+  const mq = matchMedia('(min-width: 761px)');
+  mq.addEventListener('change', (e) => {
+    if (e.matches && isOpen) setOpen(false);
+  });
+}

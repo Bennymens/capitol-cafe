@@ -1,11 +1,14 @@
 import * as THREE from 'three';
 
-/* ---------- 4 story textures for the single falling, flipping 3D card ---------- */
+/* ---------- 7 story textures for the single falling, flipping 3D card ---------- */
 const STORY_IMGS = [
-  '/cards/dish-6.jpg', // 0: Chef plating
-  '/cards/dish-1.jpg', // 1: Smoky Jollof
-  '/cards/dish-5.jpg', // 2: Luxury buffet spread
-  '/cards/dish-4.jpg', // 3: Candlelit guests
+  '/cards/dish-6.jpg', // Chef plating
+  '/cards/dish-1.jpg', // Smoky Jollof
+  '/cards/dish-5.jpg', // Luxury buffet spread
+  '/cards/dish-4.jpg', // Candlelit guests
+  '/cards/dish-3.jpg', // Grilled mains
+  '/cards/dish-7.jpg', // Plated delicacies
+  '/cards/dish-8.jpg', // Event hospitality
 ];
 
 function loadCardTexture(url) {
@@ -164,7 +167,7 @@ const POST_FRAG = /* glsl */ `
   }
 `;
 
-export function initAboutStage(container, { reduced = false } = {}) {
+export function initAboutStage(container, { reduced = false, steps = 12 } = {}) {
   const canvas = document.createElement('canvas');
   canvas.className = 'about__canvas';
   container.append(canvas);
@@ -264,12 +267,12 @@ export function initAboutStage(container, { reduced = false } = {}) {
     cy += (tcy - cy) * 0.12;
     cursorAmt += (targetCursorAmt - cursorAmt) * 0.08;
 
-    // 5 checkpoints across progress [0..1] -> t in [0..4]
-    const stage = curP * 4.0;
+    // N checkpoints across progress [0..1] -> stage in [0..steps]
+    const stage = curP * steps;
 
     // Smooth S-curve horizontal sway as the single card falls from checkpoint to checkpoint:
-    // CP0 (right) -> CP1 (left) -> CP2 (right) -> CP3 (left) -> CP4 (center finale)
-    const finaleBlend = THREE.MathUtils.smoothstep(stage, 3.15, 4.0);
+    // Even CPs (card right) <-> Odd CPs (card left) -> Finale (card center)
+    const finaleBlend = THREE.MathUtils.smoothstep(stage, steps - 0.85, steps);
     const swayAmp = isMobile ? viewW * 0.08 : viewW * 0.21;
     const xSway = Math.cos(stage * Math.PI) * swayAmp;
     const x = THREE.MathUtils.lerp(xSway, 0, finaleBlend);
@@ -283,14 +286,16 @@ export function initAboutStage(container, { reduced = false } = {}) {
     // Depth breathing as it tumbles forward and settles into the hero finale
     const z = Math.sin(stage * Math.PI) * 0.45 + finaleBlend * 0.55;
 
-    // 4 full half-flips (0 -> pi -> 2pi -> 3pi -> 4pi) so each checkpoint reveals a fresh dish side!
+    // Half-flip per checkpoint (0 -> pi -> 2pi ... -> steps*pi) so each checkpoint reveals a fresh dish side!
     const rotY = stage * Math.PI;
     const rotX = Math.sin(stage * Math.PI * 2) * 0.24 * (1 - finaleBlend) + (reduced ? 0 : Math.cos(time * 0.9) * 0.04);
     const rotZ = -Math.sin(stage * Math.PI) * 0.18 * (1 - finaleBlend);
 
     // Swap front/back textures seamlessly while each side is facing away!
-    const frontIdx = stage < 1.5 ? 0 : stage < 3.5 ? 2 : 0;
-    const backIdx = stage < 2.5 ? 1 : 3;
+    const frontStep = Math.floor((stage + 0.5) / 2);
+    const backStep = Math.max(0, Math.floor((stage - 0.5) / 2));
+    const frontIdx = (frontStep * 2) % textures.length;
+    const backIdx = (backStep * 2 + 1) % textures.length;
     mat.uniforms.uTexFront.value = textures[frontIdx];
     mat.uniforms.uTexBack.value = textures[backIdx];
 
